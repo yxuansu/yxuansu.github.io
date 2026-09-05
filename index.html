@@ -238,35 +238,43 @@
         }
 
         .exp-roles {
+            margin-top: 8px;
             list-style: none;
-            margin-top: 6px;
             display: flex;
             flex-direction: column;
-            gap: 4px;
+            gap: 12px;
         }
 
-        .exp-roles li {
-            font-size: 13px;
-            color: var(--text-muted);
-            display: grid;
-            grid-template-columns: 1fr auto;
-            gap: 24px;
+        .exp-roles .role-row {
+            display: flex;
+            align-items: baseline;
         }
 
         .exp-roles .role-title {
             color: var(--text-secondary);
-        }
-
-        .exp-roles .current .role-title {
-            color: var(--text);
             font-weight: 500;
+            font-size: 14px;
+            flex: 1;
         }
 
         .exp-roles .role-date {
             font-size: 12px;
             color: var(--text-muted);
+            width: 160px;
+            flex-shrink: 0;
             text-align: left;
-            min-width: 150px;
+        }
+
+        .exp-roles .current .role-title {
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .exp-roles .role-desc {
+            font-size: 12px;
+            color: #94a3b8;
+            line-height: 1.5;
+            margin-top: 1px;
         }
 
         .exp-single-role {
@@ -597,9 +605,18 @@
             <div class="exp-info">
                 <div class="exp-org"><a href="https://cohere.com" target="_blank">Cohere</a> <span class="exp-loc">· London</span></div>
                 <ul class="exp-roles">
-                    <li class="current"><span class="role-title">Staff Research Scientist</span> <span class="role-date">Jul 2026 — Present</span></li>
-                    <li><span class="role-title">Senior Research Scientist</span> <span class="role-date">Jun 2025 — Jul 2026</span></li>
-                    <li><span class="role-title">Research Scientist</span> <span class="role-date">May 2023 — Jun 2025</span></li>
+                    <li class="current">
+                        <div class="role-row"><span class="role-title">Staff Research Scientist</span><span class="role-date">Jul 2026 — Present</span></div>
+                        <div class="role-desc">Developing post-training recipe for agentic AI.</div>
+                    </li>
+                    <li>
+                        <div class="role-row"><span class="role-title">Senior Research Scientist</span><span class="role-date">Jun 2025 — Jul 2026</span></div>
+                        <div class="role-desc">Core contributor to the post-training of Command A+. Led the post-training of Command A Reasoning.</div>
+                    </li>
+                    <li>
+                        <div class="role-row"><span class="role-title">Research Scientist</span><span class="role-date">May 2023 — Jun 2025</span></div>
+                        <div class="role-desc">Contributed to the post-training of Command A, Command R7B, Command R+, and Command R.</div>
+                    </li>
                 </ul>
             </div>
         </li>
