@@ -430,6 +430,47 @@
             font-style: normal;
         }
 
+        .pub-item .pub-venue a {
+            color: var(--text-muted);
+            font-style: normal;
+            text-decoration: none;
+        }
+
+        .pub-item .pub-venue a:hover {
+            color: var(--accent);
+        }
+
+        .pub-featured {
+            background: #f5f8ff;
+            border-color: #c7d7fb;
+            border-left: 3px solid var(--accent);
+        }
+
+        .pub-featured .pub-title {
+            font-size: 15px;
+        }
+
+        .pub-badge {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+            color: var(--accent);
+            background: var(--accent-light);
+            padding: 1px 7px;
+            border-radius: 10px;
+            margin-right: 8px;
+            vertical-align: 2px;
+        }
+
+        .pub-tldr {
+            font-size: 13px;
+            color: var(--text);
+            margin-top: 6px;
+            line-height: 1.55;
+        }
+
         /* --- MENTORSHIP --- */
         .mentee-list {
             list-style: none;
@@ -688,6 +729,12 @@
         Highlights below · full list on <a href="https://scholar.google.com/citations?user=VuVuWEoAAAAJ" target="_blank">Google Scholar</a>
     </p>
     <ul class="pub-list">
+        <li class="pub-item pub-featured">
+            <div class="pub-title"><span class="pub-badge">New</span><a href="https://scalableworlds.ai/research/rsi-audit/" target="_blank">RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement</a></div>
+            <div class="pub-tldr">Can frontier agents find the broken tests in RL environments? Across 26 models on 40 long-horizon SWE environments, the best audits only 57.5% correctly.</div>
+            <div class="pub-authors">Zhengyan Shi, <b>Yixuan Su</b>, Anqing Zheng, Billy Porter, Jeonghye Kim, Yao Lu, Hyunwoo Kim, Qiang Zhang, Xingdi Yuan</div>
+            <div class="pub-venue">2026 · <a href="https://scalableworlds.ai/research/rsi-audit/" target="_blank">Project page</a> · <a href="https://scalableworlds.ai/research/rsi-audit/paper.pdf" target="_blank">Paper</a></div>
+        </li>
         <li class="pub-item">
             <div class="pub-title"><a href="https://arxiv.org/abs/2202.06417" target="_blank">A Contrastive Framework for Neural Text Generation</a></div>
             <div class="pub-authors"><b>Yixuan Su</b>, Tian Lan, Yan Wang, Dani Yogatama, Lingpeng Kong, Nigel Collier</div>
